@@ -28,8 +28,8 @@ const router = createBrowserRouter([
       Component:Listing
     },
    ],
-   path:'footer',
-   Component:Footer
+  //  path:'footer',
+  //  Component:Footer
   },
 ]);
 
